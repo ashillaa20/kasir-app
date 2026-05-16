@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/kasir-app/static/css/main.09428a60.chunk.css",
+    "main.js": "/kasir-app/static/js/main.6fbd987f.chunk.js",
+    "main.js.map": "/kasir-app/static/js/main.6fbd987f.chunk.js.map",
+    "runtime-main.js": "/kasir-app/static/js/runtime-main.d83fa3c8.js",
+    "runtime-main.js.map": "/kasir-app/static/js/runtime-main.d83fa3c8.js.map",
+    "static/css/2.c5d84db0.chunk.css": "/kasir-app/static/css/2.c5d84db0.chunk.css",
+    "static/js/2.2e27dee5.chunk.js": "/kasir-app/static/js/2.2e27dee5.chunk.js",
+    "static/js/2.2e27dee5.chunk.js.map": "/kasir-app/static/js/2.2e27dee5.chunk.js.map",
+    "index.html": "/kasir-app/index.html",
+    "precache-manifest.166fa33ca013a716d1302b959257d38a.js": "/kasir-app/precache-manifest.166fa33ca013a716d1302b959257d38a.js",
+    "service-worker.js": "/kasir-app/service-worker.js",
+    "static/css/2.c5d84db0.chunk.css.map": "/kasir-app/static/css/2.c5d84db0.chunk.css.map",
+    "static/css/main.09428a60.chunk.css.map": "/kasir-app/static/css/main.09428a60.chunk.css.map",
+    "static/js/2.2e27dee5.chunk.js.LICENSE.txt": "/kasir-app/static/js/2.2e27dee5.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.d83fa3c8.js",
+    "static/css/2.c5d84db0.chunk.css",
+    "static/js/2.2e27dee5.chunk.js",
+    "static/css/main.09428a60.chunk.css",
+    "static/js/main.6fbd987f.chunk.js"
+  ]
+}
